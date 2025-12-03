@@ -1,0 +1,415 @@
+/* Additional custom styles for Packet Bytes theme */
+
+/* ==========================================================================
+   Custom Components
+   ========================================================================== */
+
+/* Newsletter signup enhancement */
+.newsletter-form {
+    position: relative;
+}
+
+.newsletter-form input[type="email"] {
+    padding-right: 120px;
+}
+
+.newsletter-form button {
+    position: absolute;
+    right: 4px;
+    top: 4px;
+    bottom: 4px;
+    border: none;
+    background-color: var(--primary-blue);
+    color: white;
+    padding: 0 20px;
+    border-radius: calc(var(--border-radius) - 2px);
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background-color: var(--hover-blue);
+}
+
+/* Enhanced card components */
+.enhanced-card {
+    background: var(--background-white);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-light);
+    transition: all 0.3s ease;
+}
+
+.enhanced-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+    border-color: var(--primary-blue);
+}
+
+/* Protocol badges */
+.protocol-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    background-color: var(--background-gray);
+    color: var(--primary-blue);
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border: 1px solid var(--primary-blue);
+    transition: all 0.3s ease;
+}
+
+.protocol-badge:hover {
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+}
+
+/* Network diagram styles */
+.network-diagram {
+    background-color: var(--background-gray);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
+    margin: var(--spacing-xl) 0;
+    border: 1px solid var(--border-light);
+    text-align: center;
+}
+
+.network-diagram img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-md);
+}
+
+/* Configuration blocks */
+.config-block {
+    background-color: #1e1e1e;
+    color: #e6e6e6;
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
+    margin: var(--spacing-lg) 0;
+    position: relative;
+    overflow-x: auto;
+}
+
+.config-block::before {
+    content: 'Configuration';
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background-color: var(--accent-orange);
+    color: white;
+    padding: 2px 8px;
+    font-size: 0.75rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.config-block pre {
+    margin: 0;
+    background: none;
+    color: inherit;
+    padding: 0;
+}
+
+/* Lab exercise styling */
+.lab-exercise {
+    background: linear-gradient(135deg, #fef3c7, #fed7aa);
+    border-left: 4px solid var(--accent-orange);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-xl) 0;
+    border-radius: var(--border-radius);
+}
+
+.lab-exercise h4 {
+    color: var(--accent-orange);
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.lab-exercise h4::before {
+    content: '🔬';
+    font-size: 1.2em;
+}
+
+/* Practical implementation styling */
+.practical-implementation {
+    background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+    border-left: 4px solid var(--primary-blue);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-xl) 0;
+    border-radius: var(--border-radius);
+}
+
+.practical-implementation h4 {
+    color: var(--primary-blue);
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.practical-implementation h4::before {
+    content: '⚙️';
+    font-size: 1.2em;
+}
+
+/* Command line styling */
+.command-line {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    overflow-x: auto;
+    margin: var(--spacing-md) 0;
+}
+
+.command-line::before {
+    content: '$ ';
+    color: var(--accent-green);
+    font-weight: bold;
+}
+
+/* Output blocks */
+.output-block {
+    background-color: #f8fafc;
+    border: 1px solid var(--border-light);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    margin: var(--spacing-md) 0;
+    overflow-x: auto;
+}
+
+/* Topology diagrams */
+.topology-diagram {
+    background: linear-gradient(135deg, #f9fafb, #f3f4f6);
+    padding: var(--spacing-xl);
+    border-radius: var(--border-radius-lg);
+    text-align: center;
+    margin: var(--spacing-xl) 0;
+    border: 2px dashed var(--border-medium);
+}
+
+/* Protocol flow diagrams */
+.protocol-flow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--background-gray);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
+    margin: var(--spacing-lg) 0;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.flow-step {
+    background-color: var(--primary-blue);
+    color: white;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-align: center;
+    min-width: 80px;
+}
+
+.flow-arrow::after {
+    content: '→';
+    color: var(--primary-blue);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Routing table styles */
+.routing-table {
+    overflow-x: auto;
+    margin: var(--spacing-lg) 0;
+}
+
+.routing-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+}
+
+.routing-table th,
+.routing-table td {
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 1px solid var(--border-light);
+    text-align: left;
+}
+
+.routing-table th {
+    background-color: var(--primary-blue);
+    color: white;
+    font-weight: 600;
+}
+
+.routing-table tr:nth-child(even) {
+    background-color: var(--background-gray);
+}
+
+/* Warning and info boxes */
+.warning-box {
+    background-color: #fef3c7;
+    border: 1px solid #f59e0b;
+    border-left: 4px solid #f59e0b;
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
+    margin: var(--spacing-lg) 0;
+}
+
+.warning-box h4 {
+    color: #f59e0b;
+    margin-bottom: var(--spacing-sm);
+}
+
+.info-box {
+    background-color: #dbeafe;
+    border: 1px solid var(--primary-blue);
+    border-left: 4px solid var(--primary-blue);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
+    margin: var(--spacing-lg) 0;
+}
+
+.info-box h4 {
+    color: var(--primary-blue);
+    margin-bottom: var(--spacing-sm);
+}
+
+.success-box {
+    background-color: #dcfce7;
+    border: 1px solid var(--accent-green);
+    border-left: 4px solid var(--accent-green);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
+    margin: var(--spacing-lg) 0;
+}
+
+.success-box h4 {
+    color: var(--accent-green);
+    margin-bottom: var(--spacing-sm);
+}
+
+/* ==========================================================================
+   Enhanced Mobile Styles
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .protocol-flow {
+        flex-direction: column;
+    }
+    
+    .flow-arrow::after {
+        content: '↓';
+        display: block;
+        text-align: center;
+        margin: var(--spacing-sm) 0;
+    }
+    
+    .config-block,
+    .command-line,
+    .output-block {
+        font-size: 0.75rem;
+    }
+    
+    .routing-table {
+        font-size: 0.75rem;
+    }
+    
+    .routing-table th,
+    .routing-table td {
+        padding: var(--spacing-xs) var(--spacing-sm);
+    }
+}
+
+/* ==========================================================================
+   Print Styles
+   ========================================================================== */
+
+@media print {
+    .site-header,
+    .site-footer,
+    .share-buttons,
+    .back-to-top,
+    .copy-code-btn,
+    .search-form-container {
+        display: none !important;
+    }
+    
+    .single-post {
+        margin: 0;
+        padding: 0;
+    }
+    
+    .post-content {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    
+    .config-block,
+    .command-line,
+    .output-block {
+        background: #f8f9fa !important;
+        color: #000 !important;
+        border: 1px solid #ccc !important;
+        page-break-inside: avoid;
+    }
+    
+    .practical-implementation,
+    .lab-exercise {
+        background: #f8f9fa !important;
+        page-break-inside: avoid;
+    }
+    
+    h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+    }
+    
+    img {
+        max-width: 100% !important;
+        page-break-inside: avoid;
+    }
+}
+
+/* ==========================================================================
+   Dark Mode Support (Optional)
+   ========================================================================== */
+
+@media (prefers-color-scheme: dark) {
+    .auto-dark-mode {
+        --text-primary: #f9fafb;
+        --text-secondary: #d1d5db;
+        --text-light: #9ca3af;
+        --background-white: #1f2937;
+        --background-gray: #111827;
+        --border-light: #374151;
+        --border-medium: #4b5563;
+    }
+    
+    .auto-dark-mode .config-block {
+        background-color: #0f172a;
+        border-color: #334155;
+    }
+    
+    .auto-dark-mode .routing-table th {
+        background-color: var(--dark-blue);
+    }
+    
+    .auto-dark-mode .routing-table tr:nth-child(even) {
+        background-color: #374151;
+    }
+}
